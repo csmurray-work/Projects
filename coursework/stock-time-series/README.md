@@ -25,7 +25,7 @@ I used the [Rdatasets mirror](https://vincentarelbundock.github.io/Rdatasets/) a
 
 ```sh
 curl -fL https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/datasets/EuStockMarkets.csv -o indices.csv
-python benchmark.py indices.csv
+cd coursework/stock-time-series\npython benchmark.py indices.csv
 ```
 
 The benchmark uses only the historical series. It verifies the file digest, observation order and common evaluation window before reporting the errors.
