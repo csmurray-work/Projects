@@ -1,6 +1,6 @@
-# Survival analysis in a randomized lung cancer study
+# Clinical survival analysis and computational coursework
 
-I started with a difference of 51 days between two median survival times. Then I looked at the full curves. By day 180, the group with the shorter median had a slightly higher estimated probability of survival.
+I use this repository to bring together smaller analyses and coursework that don't need their own standalone project. One analysis I returned to was a historical lung cancer study: the two treatment groups had median survival times 51 days apart, but the full survival curves told a more complicated story. By day 180, the group with the shorter median had a slightly higher estimated probability of survival.
 
 I used the [Veterans’ Administration lung cancer study](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/veteran.html), a historical randomized comparison of two regimens. My analysis is unadjusted and exploratory.
 
@@ -34,7 +34,7 @@ I check the file digest before analysis. Status 1 indicates an event and 0 indic
 
 I assume independent censoring within each arm. I would next examine baseline differences and estimate restricted mean survival with uncertainty over a justified common follow-up period.
 
-## Related work
+## Related research
 
 [Graduate research](https://github.com/csmurray-work/parkinsons-thesis) · [Protein networks](https://github.com/csmurray-work/PD-WPPINA) · [Transport model](https://github.com/csmurray-work/compartment-model-demo) · [Diabetes trial endpoints](https://github.com/csmurray-work/glucose-insulin-model)
 
