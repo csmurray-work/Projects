@@ -37,6 +37,10 @@ python plot_survival.py veteran.csv
 
 The scripts check the input version and calculate the estimates. My [SAS comparison](https://github.com/csmurray-work/sas-clinical-trials) explores the same public survival dataset using a different programming environment; native SAS execution still needs verification.
 
+## SAS and Python together
+
+I can use SAS OnDemand for Academics and SAS Viya for Academics to run and compare the [clinical study programs](https://github.com/csmurray-work/sas-clinical-trials). I keep the SAS source and its environment instructions there rather than duplicating code in this coursework repository. This survival project remains the Python reference for comparing outputs across the tools; the native SAS runs still need to be verified.
+
 ## Reproducing the coursework
 
 The stock-index benchmark has its own [instructions and tests](coursework/stock-time-series/README.md). Other coursework folders are preserved under their original names until I finish reviewing the original assignments and their source files. I don't want to rename an assignment or claim a result without confirming what the submitted work actually contained.
