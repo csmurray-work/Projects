@@ -4,6 +4,18 @@ I use Python to explore biological networks and model how material moves between
 
 ## Featured projects
 
+### [Parkinson’s disease thesis](https://github.com/csmurray-work/parkinsons-thesis)
+
+Start with the research questions behind the network and transport examples below. A short Python experiment shows why comparing simulation rows by position can be misleading.
+
+### [Glucose–insulin feedback](https://github.com/csmurray-work/glucose-insulin-model)
+
+Compare peak glucose excursion and area under the curve across two synthetic scenarios. Tests track each meal through a 24-hour simulation.
+
+### [Stock time series](https://github.com/csmurray-work/stock-time-series)
+
+Compare a trailing mean with the previous close using the same chronological holdouts.
+
 ### [PD-WPPINA · Mapping protein associations](https://github.com/csmurray-work/PD-WPPINA)
 
 How many proteins in a two-layer association network also appear on a disease map? This example filters weighted edges, removes duplicate paths and checks protein names against an SBML file. The example uses synthetic data and runs entirely in the Python standard library.
