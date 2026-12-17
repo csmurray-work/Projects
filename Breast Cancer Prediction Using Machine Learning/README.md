@@ -1,49 +1,13 @@
-# Breast Cancer Diagnosis Prediction
+# Breast cancer classification coursework
 
-A machine-learning project using the **Breast Cancer Wisconsin (Diagnostic)** dataset to classify observations as benign or malignant using Logisitic Regression.
+This archived exercise uses the [Breast Cancer Wisconsin (Diagnostic) dataset](https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic) to explore a logistic-regression classifier. It is not a clinical diagnostic tool.
 
-## Project Question
+## What the notebook contains
 
-**Can quantitative measurements from digitized breast-cell images distinguish benign from malignant diagnoses?**
+The [original notebook](breast_cancer_prediction.ipynb) loads 569 observations, drops a column with missing values while retaining all 569 rows, and uses a 75/25 train/test split. The historical notebook is preserved as written; it expects a local dataset file.
 
-## Approach
+## What the saved results mean
 
-1. Audit and clean the dataset.
-2. Examine the diagnosis distribution.
-3. Separate the target and predictors.
-4. Create a stratified 75/25 train/test split.
-5. Standardize features without test-set leakage.
-6. Train an interpretable logistic-regression baseline.
-7. Evaluate accuracy, precision, recall, F1, ROC-AUC, and the confusion matrix.
-8. Interpret the results and document limitations.
+The saved predictions match 134 of 143 test labels (93.7% accuracy) and capture 45 of 46 malignant labels (97.8% malignant recall). These describe one historical run only. The split was not stratified or seeded, and the scaler was fitted separately to the test features. That uses information from the test set and makes the reported performance unsuitable as a validated estimate.
 
-## Key Result
-
-The original notebook run reported **93.7% accuracy** and **97.8% malignant recall** on 143 test observations.
-
-The original preprocessing contained a test-set scaling issue, so those numbers are retained as historical results rather than presented as the final validated performance. The revised notebook fixes the preprocessing with a scikit-learn `Pipeline`.
-
-## Conclusion
-
-The dataset shows strong predictive signal for distinguishing benign and malignant observations with an interpretable baseline model.
-
-This is a **machine-learning portfolio project, not a clinical diagnostic tool**. External validation, cross-validation, calibration, and model comparison would be needed before making stronger claims.
-
-## Dataset
-
-- UCI: https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic
-- Kaggle: https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data
-
-## Notebook
-
-`breast_cancer_prediction_storyline.ipynb` presents the project as a narrative:
-
-**Question → Data → Evidence → Model → Errors → Conclusion → Next Steps**
-
-## Next Steps
-
-- Repeated stratified cross-validation
-- Compare Logistic Regression, SVM, Random Forest, and Gradient Boosting
-- Analyze feature importance/coefficient stability
-- Evaluate probability calibration and decision thresholds
-- Test on independent data
+A corrected evaluation would use a seeded, stratified split and fit a scikit-learn pipeline containing the scaler and classifier on training data only. No revised notebook or corrected performance estimate is published here.
