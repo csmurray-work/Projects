@@ -1,21 +1,25 @@
-# Biostatistics and clinical research
+# Survival analysis in a randomized lung cancer study
 
-## Why do the medians and the full survival curves tell different stories?
+I started with a difference of 51 days between two median survival times. Then I looked at the full curves. By day 180, the group with the shorter median had a slightly higher estimated probability of survival.
 
-I use the [Veterans’ Administration lung cancer study](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/veteran.html) to practice working with censored outcomes. This historical randomized trial compares two treatment regimens. I wanted to see how much I’d miss by reporting only the median.
+I used the [Veterans’ Administration lung cancer study](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/veteran.html), a historical randomized comparison of two regimens. My analysis is unadjusted and exploratory.
 
-![Kaplan–Meier curves and numbers at risk for the first 360 days](survival.svg)
+![Kaplan–Meier curves and participants at risk through day 360](survival.svg)
 
 | Arm | Participants | Events | Censored | Median days | Day 90 survival | Day 180 survival |
 |---|---:|---:|---:|---:|---:|---:|
 | Standard | 69 | 64 | 5 | 103 | 54.7% | 21.2% |
 | Test | 68 | 64 | 4 | 52 | 38.0% | 23.3% |
 
-The median difference is 51 days. By day 180 the ordering has reversed, with just 13 and 14 participants still at risk immediately before that day. The two-sided log-rank test over **all follow-up** gives p = 0.928. A median captures one crossing of the 50% line. The log-rank statistic combines observed and expected events across time, so differences in opposite directions can offset one another. This result does not establish equivalence.
+## Reading the curves
 
-### Reproduce the analysis
+At day 180, only 13 participants in the standard arm and 14 in the test arm were still at risk immediately before that day’s events. I show the risk table because the tail of each curve depends on progressively fewer people.
 
-Use Python 3.12 in a fresh environment. The scripts read a local copy of the public [Rdatasets mirror](https://vincentarelbundock.github.io/Rdatasets/) of the R survival package dataset. They check its SHA-256 digest. This repo contains code and aggregate output only.
+The two-sided log-rank test over all follow-up gives **p = 0.928**. The median captures the first time estimated survival reaches 50%. The log-rank test combines differences over time, and differences in opposite directions can offset each other. This result does not establish equivalence.
+
+## Reproduce the analysis
+
+I used Python 3.12 and the public [Rdatasets mirror](https://vincentarelbundock.github.io/Rdatasets/). Run these commands from the project root in a virtual environment.
 
 ```sh
 python -m pip install scipy==1.17.0
@@ -24,21 +28,15 @@ python survival_analysis.py veteran.csv
 python plot_survival.py veteran.csv
 ```
 
-[Analysis](survival_analysis.py) · [Figure code](plot_survival.py) · [SAS programming case studies](https://github.com/csmurray-work/sas-clinical-trials)
+[Analysis script](survival_analysis.py) · [Figure script](plot_survival.py) · [SAS comparison](https://github.com/csmurray-work/sas-clinical-trials)
 
-I treated status 1 as an event and 0 as right censoring. At tied times I included those censored that day in the risk set. The script checks a hand-calculated tie example and compares the product-limit estimate with SciPy at each recorded time. The graph stops at 360 days and omits censor marks for readability.
+I check the file digest before analysis. Status 1 indicates an event and 0 indicates right censoring. For tied times I keep people censored that day in the risk set when calculating that day’s events. I check a hand-calculated tie example and compare each estimate with SciPy. The figure stops at 360 days, while the test includes all follow-up.
 
-This unadjusted teaching analysis assumes independent censoring within arms. It does not assess baseline imbalances, establish a treatment recommendation or replace a prespecified analysis. I would next examine uncertainty in restricted mean survival over a justified common horizon.
+I assume independent censoring within each arm. I would next examine baseline differences and estimate restricted mean survival with uncertainty over a justified common follow-up period.
 
-## Other work
+## Related work
 
-For my graduate work, start with the [Parkinson’s disease thesis companion](https://github.com/csmurray-work/parkinsons-thesis). The collections below separate research demonstrations from coursework and general analytics.
-
-## Biological modeling and bioinformatics
-
-- [Protein network coverage](https://github.com/csmurray-work/PD-WPPINA) compares a two-layer neighborhood with a synthetic SBML map. Run `python verify.py` to compare SQLite and Python across 1,001 score cutoffs.
-- [Four-compartment transport](https://github.com/csmurray-work/compartment-model-demo) follows redistribution and elimination. A base R script summarizes the Python simulation.
-- [Glucose and insulin feedback](https://github.com/csmurray-work/glucose-insulin-model) compares meal responses under two sensitivity settings using a one-minute time step.
+[Graduate research](https://github.com/csmurray-work/parkinsons-thesis) · [Protein networks](https://github.com/csmurray-work/PD-WPPINA) · [Transport model](https://github.com/csmurray-work/compartment-model-demo) · [Glucose feedback](https://github.com/csmurray-work/glucose-insulin-model)
 
 ## Coursework and general analytics
 
