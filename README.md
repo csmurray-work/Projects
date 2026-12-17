@@ -4,15 +4,15 @@ I use Python to explore biological networks and model how material moves between
 
 ## Featured projects
 
-### [PD-WPPINA · Mapping protein associations](PD-WPPINA/)
+### [PD-WPPINA · Mapping protein associations](https://github.com/csmurray-work/PD-WPPINA)
 
 How many proteins in a two-layer association network also appear on a disease map? This example filters weighted edges, removes duplicate paths and checks protein names against an SBML file. The example uses synthetic data and runs entirely in the Python standard library.
 
-### [Four-compartment transport model](compartment-model-demo/)
+### [Four-compartment transport model](https://github.com/csmurray-work/compartment-model-demo)
 
 How can tissue amounts rise while the total amount falls? A matrix exponential simulation follows redistribution and elimination. Tests cover mass conservation, exponential decay and invalid inputs.
 
-[![Simulated redistribution and total amount remaining](compartment-model-demo/trajectory.png)](compartment-model-demo/)
+[![Simulated redistribution and total amount remaining](https://raw.githubusercontent.com/csmurray-work/compartment-model-demo/main/trajectory.png)](https://github.com/csmurray-work/compartment-model-demo)
 
 ## More projects
 
