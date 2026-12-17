@@ -1,50 +1,50 @@
-# Clinical survival analysis and computational coursework
+# Projects and coursework
 
-I use this repository to bring together smaller analyses and coursework that don't need their own standalone project. One analysis I returned to was a historical lung cancer study: the two treatment groups had median survival times 51 days apart, but the full survival curves told a more complicated story. By day 180, the group with the shorter median had a slightly higher estimated probability of survival.
+I use this repository for smaller analyses and course projects that helped me practice programming, statistics, and working with real datasets. Rather than giving every assignment its own repository, I'm keeping the work together and making it easier to find.
 
-I used the [Veterans’ Administration lung cancer study](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/veteran.html), a historical randomized comparison of two regimens. My analysis is unadjusted and exploratory.
+## Start here
 
-![Kaplan–Meier curves and participants at risk through day 360](survival.svg)
+| Area | Project | What I explored |
+|---|---|---|
+| Clinical statistics | [Survival analysis](#survival-analysis) | Kaplan–Meier curves, censoring, and treatment comparisons in the Veterans' Administration lung cancer study |
+| Time-series methods | [Stock-index forecasting](coursework/stock-time-series/) | Whether trailing averages improve on a previous-close forecast |
+| Bioinformatics | [Access bioinformatics databases](Access%20Bioinformatics%20Databases%20Using%20Biopython/) | Retrieving and working with biological records |
+| Machine learning | [Breast cancer prediction](Breast%20Cancer%20Prediction%20Using%20Machine%20Learning/) | A coursework classification exercise, not a clinical prediction tool |
+| Financial analytics | [Financial reporting](Financial%20Reporting%20and%20Analysis/) | Organizing and analyzing financial data |
 
-| Arm | Participants | Events | Censored | Median days | Day 90 survival | Day 180 survival |
-|---|---:|---:|---:|---:|---:|---:|
-| Standard | 69 | 64 | 5 | 103 | 54.7% | 21.2% |
-| Test | 68 | 64 | 4 | 52 | 38.0% | 23.3% |
+These are different kinds of exercises, so I keep their data, methods, and limitations with each project instead of presenting them as one study.
 
-## Reading the curves
+## Survival analysis
 
-At day 180, only 13 participants in the standard arm and 14 in the test arm were still at risk immediately before that day’s events. I show the risk table because the tail of each curve depends on progressively fewer people.
+I revisited the [Veterans' Administration lung cancer study](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/veteran.html) after noticing that the treatment groups had very different median survival times. Looking at the full Kaplan–Meier curves gave a more nuanced picture: the estimated curves cross, and the unadjusted log-rank comparison does not establish a difference between groups.
 
-The two-sided log-rank test over all follow-up gives **p = 0.928**. The median captures the first time estimated survival reaches 50%. The log-rank test combines differences over time, and differences in opposite directions can offset each other. This result does not establish equivalence.
+![Kaplan–Meier survival curves and risk table](survival.svg)
 
-## Reproduce the analysis
+| Arm | Participants | Events | Median survival (days) | Survival at day 180 |
+|---|---:|---:|---:|---:|
+| Standard | 69 | 64 | 103 | 21.2% |
+| Test | 68 | 64 | 52 | 23.3% |
 
-I used Python 3.12 and the public [Rdatasets mirror](https://vincentarelbundock.github.io/Rdatasets/). Run these commands from the project root in a virtual environment.
+The two-sided log-rank p-value is approximately 0.928. That is not evidence of equivalence, and the later portions of the curves rely on relatively few people remaining at risk. This is an exploratory, unadjusted analysis of a historical public dataset.
 
-```sh
+To reproduce it, download the [public CSV](https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/survival/veteran.csv), then run:
+
+```bash
 python -m pip install scipy==1.17.0
-curl -fL https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/survival/veteran.csv -o veteran.csv
 python survival_analysis.py veteran.csv
 python plot_survival.py veteran.csv
 ```
 
-[Analysis script](survival_analysis.py) · [Figure script](plot_survival.py) · [SAS comparison](https://github.com/csmurray-work/sas-clinical-trials)
+The scripts check the input version and calculate the estimates. My [SAS comparison](https://github.com/csmurray-work/sas-clinical-trials) explores the same public survival dataset using a different programming environment; native SAS execution still needs verification.
 
-I check the file digest before analysis. Status 1 indicates an event and 0 indicates right censoring. For tied times I keep people censored that day in the risk set when calculating that day’s events. I check a hand-calculated tie example and compare each estimate with SciPy. The figure stops at 360 days, while the test includes all follow-up.
+## Reproducing the coursework
 
-I assume independent censoring within each arm. I would next examine baseline differences and estimate restricted mean survival with uncertainty over a justified common follow-up period.
+The stock-index benchmark has its own [instructions and tests](coursework/stock-time-series/README.md). Other coursework folders are preserved under their original names until I finish reviewing the original assignments and their source files. I don't want to rename an assignment or claim a result without confirming what the submitted work actually contained.
 
 ## Related research
 
-[Graduate research](https://github.com/csmurray-work/parkinsons-thesis) · [Protein networks](https://github.com/csmurray-work/PD-WPPINA) · [Transport model](https://github.com/csmurray-work/compartment-model-demo) · [Diabetes trial endpoints](https://github.com/csmurray-work/sas-clinical-trials/tree/main/studies/NCT03095651)
+My larger research projects live separately: [Parkinson's disease thesis](https://github.com/csmurray-work/parkinsons-thesis), [protein-network analysis](https://github.com/csmurray-work/PD-WPPINA), and [compartmental pharmacokinetics](https://github.com/csmurray-work/compartment-model-demo). Public clinical-study endpoint extraction is in [SAS clinical trials](https://github.com/csmurray-work/sas-clinical-trials/tree/main/studies/NCT03095651).
 
-## Coursework and general analytics
+## Sources and attribution
 
-| Project | Focus |
-|---|---|
-| [Bioinformatics databases](Access%20Bioinformatics%20Databases%20Using%20Biopython/) | Retrieving biological records with Biopython |
-| [Breast cancer prediction](Breast%20Cancer%20Prediction%20Using%20Machine%20Learning/) | An educational classification exercise without clinical validation |
-| [Financial reporting and analysis](Financial%20Reporting%20and%20Analysis/) | Organizing financial data for reporting |
-| [Stock time series](coursework/stock-time-series) | Evaluate four historical indices using matched chronological holdouts |
-
-[LinkedIn](https://www.linkedin.com/in/christophersmurray/) · [Tableau](https://public.tableau.com/app/profile/christopher.s.murray/vizzes) · [Kaggle](https://www.kaggle.com/chrismurraybiomath)
+The survival and stock-index analyses use public datasets credited in their project documentation. My original assignments and scripts remain distinct from third-party datasets, published research, and software packages. If I recover more coursework from earlier archives, I'll add it only after checking its provenance and whether it contributes something useful.
