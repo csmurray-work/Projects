@@ -1,1 +1,44 @@
-ca4470e14ca8a6055a70fac978a861b867e903e9
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 435">
+<title>Estimated survival and numbers at risk over the first 360 days</title>
+<rect width="760" height="435" fill="#fff"/>
+<g font-family="sans-serif" font-size="14" fill="#20364a">
+<text x="22" y="26" font-size="19" font-weight="bold">Estimated survival · first 360 days</text>
+<path d="M116 288.0H728" stroke="#dae4ed"/>
+<text x="66" y="292.0">0%</text>
+<path d="M116 242.0H728" stroke="#dae4ed"/>
+<text x="66" y="246.0">20%</text>
+<path d="M116 196.0H728" stroke="#dae4ed"/>
+<text x="66" y="200.0">40%</text>
+<path d="M116 150.0H728" stroke="#dae4ed"/>
+<text x="66" y="154.0">60%</text>
+<path d="M116 104.0H728" stroke="#dae4ed"/>
+<text x="66" y="108.0">80%</text>
+<path d="M116 58.00000000000003H728" stroke="#dae4ed"/>
+<text x="66" y="62.00000000000003">100%</text>
+<text x="16" y="319">Day</text><text x="16" y="350">At risk</text>
+<text x="116.0" y="319" text-anchor="middle">0</text>
+<text x="218.0" y="319" text-anchor="middle">60</text>
+<text x="320.0" y="319" text-anchor="middle">120</text>
+<text x="422.0" y="319" text-anchor="middle">180</text>
+<text x="524.0" y="319" text-anchor="middle">240</text>
+<text x="626.0" y="319" text-anchor="middle">300</text>
+<text x="728.0" y="319" text-anchor="middle">360</text>
+<path d="M116 58H121.1V61.33H122.8V64.67H127.9V68.00H129.6V74.67H133.0V81.33H134.7V84.67H136.4V91.33H138.1V94.67H143.2V98.00H146.6V104.67H150.0V108.00H151.7V111.33H153.4V114.67H158.5V114.67H161.9V118.07H167.0V121.46H168.7V124.86H175.5V128.26H187.4V131.66H202.7V135.06H204.4V138.46H207.8V145.25H211.2V148.65H216.3V152.05H223.1V155.45H238.4V158.85H255.4V162.25H272.4V165.65H277.5V169.05H280.9V169.05H286.0V172.54H291.1V176.15H294.5V179.76H303.0V183.37H314.9V190.58H316.6V194.19H323.4V197.80H325.1V197.80H330.2V201.56H340.4V205.32H352.3V209.08H359.1V212.83H360.8V216.59H372.7V220.35H376.1V224.11H381.2V227.87H391.4V235.38H416.9V239.14H425.4V239.14H456.0V243.21H483.2V247.28H503.6V251.36H541.0V255.43H558.0V259.50H588.6V263.57H603.9V267.64H649.8V271.71H728" stroke="#075199" stroke-width="2.5" fill="none"/>
+<text x="16" y="378" fill="#075199" font-weight="bold">Standard</text>
+<text x="116.0" y="378" fill="#075199" text-anchor="middle">69</text>
+<text x="218.0" y="378" fill="#075199" text-anchor="middle">40</text>
+<text x="320.0" y="378" fill="#075199" text-anchor="middle">26</text>
+<text x="422.0" y="378" fill="#075199" text-anchor="middle">13</text>
+<text x="524.0" y="378" fill="#075199" text-anchor="middle">9</text>
+<text x="626.0" y="378" fill="#075199" text-anchor="middle">5</text>
+<text x="728.0" y="378" fill="#075199" text-anchor="middle">4</text>
+<path d="M116 58H117.7V64.76H119.4V68.15H127.9V74.91H129.6V81.68H138.1V85.06H141.5V91.82H146.6V95.21H148.3V101.97H150.0V105.35H151.7V108.74H156.8V115.50H158.5V125.65H165.3V129.03H167.0V132.41H168.7V135.79H172.1V139.18H177.2V142.56H189.1V145.94H190.8V149.32H192.5V152.71H197.6V156.09H199.3V159.47H202.7V166.24H204.4V173.00H206.1V176.38H219.7V179.76H240.1V183.15H252.0V189.91H257.1V189.91H258.8V193.41H263.9V196.92H269.0V200.56H277.5V204.20H284.3V211.49H291.1V211.49H304.7V219.14H306.4V222.97H342.1V226.79H354.0V230.62H394.8V234.44H432.2V238.27H457.7V242.09H508.7V245.92H527.4V250.13H597.1V254.34H694.0V258.54H722.9V262.75H728" stroke="#a23a00" stroke-width="2.5" fill="none"/>
+<text x="16" y="405" fill="#a23a00" font-weight="bold">Test</text>
+<text x="116.0" y="405" fill="#a23a00" text-anchor="middle">68</text>
+<text x="218.0" y="405" fill="#a23a00" text-anchor="middle">33</text>
+<text x="320.0" y="405" fill="#a23a00" text-anchor="middle">17</text>
+<text x="422.0" y="405" fill="#a23a00" text-anchor="middle">14</text>
+<text x="524.0" y="405" fill="#a23a00" text-anchor="middle">10</text>
+<text x="626.0" y="405" fill="#a23a00" text-anchor="middle">8</text>
+<text x="728.0" y="405" fill="#a23a00" text-anchor="middle">6</text>
+</g></svg>

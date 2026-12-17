@@ -1,10 +1,18 @@
-# Projects and coursework
+# Computational Biology and Clinical Statistics
 
-I started with a question about two treatment groups. How could their median survival times be 103 and 52 days when the full curves crossed? I worked through the follow-up records in [Python](clinical/survival/) and wrote a [SAS analysis](https://github.com/csmurray-work/sas-clinical-trials#survival-analysis-with-public-follow-up-data) to check the same estimates.
+## [Lung Cancer Survival Analysis — Kaplan–Meier Curves and Log-Rank Testing in Python and SAS](clinical/survival/)
 
-## Clinical programming
+In a study of 137 participants, the two groups reached median survival 51 days apart. By day 180, their estimated survival probabilities were only two percentage points apart. [See how I checked the results in Python and SAS.](clinical/survival/#reproduce-the-analysis)
 
-For a shorter SAS Studio exercise, start with [the diabetes study](https://github.com/csmurray-work/sas-clinical-trials#diabetes-study--nct03095651). I traced the difference between 33 exposed participants and 32 endpoint observations to one study arm. The [setup guide](https://github.com/csmurray-work/sas-clinical-trials/blob/main/docs/SAS-ENVIRONMENTS.md) covers OnDemand and Viya for Academics.
+[![Kaplan–Meier curves with participant counts through day 360](clinical/survival/survival.svg)](clinical/survival/)
+
+## [Parkinson’s Disease Pharmacokinetics — A Four-Compartment Model in Python](https://github.com/csmurray-work/compartment-model-demo)
+
+For my master’s research, I modeled how a drug moves between blood, brain, cerebrospinal fluid and peripheral tissues. The project includes my original scripts and the reconstructed model.
+
+## [Clinical Trial Programming in SAS and Python — Endpoints, Safety and Survival](https://github.com/csmurray-work/sas-clinical-trials)
+
+I use two public studies and two simulated trials to explore who contributes to each result. In the [diabetes study](https://github.com/csmurray-work/sas-clinical-trials#diabetes-study--nct03095651), I traced the difference between 33 safety observations and 32 endpoint observations to one study arm.
 
 ## Coursework
 
