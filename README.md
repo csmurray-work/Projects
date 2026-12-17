@@ -8,6 +8,8 @@
 
 ## Coursework
 
+- [Employee ratings and education · ANOVA in R](coursework/employee-ratings-r/)
+- [Gas turbine heat rates · Statistical inference in R](coursework/turbine-heat-rate-r/)
 - [Bioinformatics databases with Biopython](Access%20Bioinformatics%20Databases%20Using%20Biopython/)
 - [Breast cancer classification](Breast%20Cancer%20Prediction%20Using%20Machine%20Learning/)
 - [Financial reporting and analysis](Financial%20Reporting%20and%20Analysis/)
