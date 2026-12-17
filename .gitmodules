@@ -1,0 +1,6 @@
+[submodule "clinical/parkinsons-pharmacokinetics"]
+	path = clinical/parkinsons-pharmacokinetics
+	url = https://github.com/csmurray-work/compartment-model-demo.git
+[submodule "clinical/sas-clinical-trials"]
+	path = clinical/sas-clinical-trials
+	url = https://github.com/csmurray-work/sas-clinical-trials.git

@@ -2,7 +2,7 @@
 
 **How can two groups have median survival times of 103 and 52 days, yet a log-rank p-value of 0.9277?** I used the [Veterans’ Administration lung cancer study](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/veteran.html) to see what each summary captures.
 
-[Python analysis](survival_analysis.py) · [Plot code](plot_survival.py) · [SAS program](https://github.com/csmurray-work/sas-clinical-trials/blob/main/04_survival.sas) · [Comparison tests](test_survival.py)
+[Python analysis](survival_analysis.py) · [Plot code](plot_survival.py) · [SAS program](https://github.com/csmurray-work/sas-clinical-trials/blob/main/studies/lung-cancer-survival/04_survival.sas) · [Comparison tests](test_survival.py)
 
 ![Survival curves for standard and test arms with counts at risk through day 360](survival.svg)
 
@@ -26,7 +26,7 @@ I obtained **p = 0.9277** for the two-sided, unadjusted comparison. This result 
 
 I calculated Kaplan–Meier survival by multiplying the conditional survival probabilities at successive event times. I counted participants at risk immediately before each day and included deaths on that day in the survival estimate. When a death and censoring share a day, both people enter the risk count.
 
-I checked each step against SciPy’s survival function. In SAS OnDemand, I used PROC LIFETEST and exported [eight arm-by-day results](https://github.com/csmurray-work/sas-clinical-trials/blob/main/results/ondemand/landmarks.csv). The tests compare all eight risk counts exactly and the probabilities within 0.000000001. They also cover tied times, an entirely censored sample and an unexpected input file.
+I checked each step against SciPy’s survival function. In SAS OnDemand, I used PROC LIFETEST and exported [eight arm-by-day results](https://github.com/csmurray-work/sas-clinical-trials/blob/main/studies/lung-cancer-survival/results/ondemand/landmarks.csv). The tests compare all eight risk counts exactly and the probabilities within 0.000000001. They also cover tied times, an entirely censored sample and an unexpected input file.
 
 ## Reproduce the analysis
 
@@ -36,7 +36,7 @@ From the root of Projects, run the following in a Python environment with curl a
 cd clinical/survival
 python -m pip install scipy==1.17.0
 curl -fL https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/survival/veteran.csv -o veteran.csv
-curl -fL https://raw.githubusercontent.com/csmurray-work/sas-clinical-trials/main/results/ondemand/landmarks.csv -o landmarks.csv
+curl -fL https://raw.githubusercontent.com/csmurray-work/sas-clinical-trials/main/studies/lung-cancer-survival/results/ondemand/landmarks.csv -o landmarks.csv
 python survival_analysis.py veteran.csv
 python plot_survival.py veteran.csv
 python test_survival.py
