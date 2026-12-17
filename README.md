@@ -1,8 +1,8 @@
-# Biostatistics and clinical research | Christopher Murray
+# Biostatistics and clinical research
 
 ## Why do the medians and the full survival curves tell different stories?
 
-I used the [Veterans’ Administration lung cancer study](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/veteran.html) to practice working with censored outcomes. This historical randomized trial compares two treatment regimens. My question was how much I would miss if I reported only the median.
+This analysis uses the [Veterans’ Administration lung cancer study](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/veteran.html) to practice working with censored outcomes. This historical randomized trial compares two treatment regimens. The analysis examines what a median alone omits.
 
 ![Kaplan–Meier curves and numbers at risk for the first 360 days](survival.svg)
 
@@ -32,7 +32,7 @@ This unadjusted teaching analysis assumes independent censoring within arms. It 
 
 ## Other work
 
-For my graduate work, start with the [Parkinson’s disease thesis companion](https://github.com/csmurray-work/parkinsons-thesis). The collections below separate research demonstrations from coursework and general analytics.
+For related graduate research, see the [Parkinson’s disease thesis companion](https://github.com/csmurray-work/parkinsons-thesis). The collections below separate research demonstrations from coursework and general analytics.
 
 ## Biological modeling and bioinformatics
 
@@ -49,4 +49,3 @@ For my graduate work, start with the [Parkinson’s disease thesis companion](ht
 | [Financial reporting and analysis](Financial%20Reporting%20and%20Analysis/) | Organizing financial data for reporting |
 | [Stock time series](https://github.com/csmurray-work/stock-time-series) | Evaluate four historical indices using matched chronological holdouts |
 
-[LinkedIn](https://www.linkedin.com/in/christophersmurray/) · [Tableau](https://public.tableau.com/app/profile/christopher.s.murray/vizzes) · [Kaggle](https://www.kaggle.com/chrismurraybiomath)
