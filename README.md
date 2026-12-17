@@ -45,6 +45,6 @@ I assume independent censoring within each arm. I would next examine baseline di
 | [Bioinformatics databases](Access%20Bioinformatics%20Databases%20Using%20Biopython/) | Retrieving biological records with Biopython |
 | [Breast cancer prediction](Breast%20Cancer%20Prediction%20Using%20Machine%20Learning/) | An educational classification exercise without clinical validation |
 | [Financial reporting and analysis](Financial%20Reporting%20and%20Analysis/) | Organizing financial data for reporting |
-| [Stock time series](https://github.com/csmurray-work/stock-time-series) | Evaluate four historical indices using matched chronological holdouts |
+| [Stock time series](coursework/stock-time-series) | Evaluate four historical indices using matched chronological holdouts |
 
 [LinkedIn](https://www.linkedin.com/in/christophersmurray/) · [Tableau](https://public.tableau.com/app/profile/christopher.s.murray/vizzes) · [Kaggle](https://www.kaggle.com/chrismurraybiomath)
