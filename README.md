@@ -36,7 +36,7 @@ I assume independent censoring within each arm. I would next examine baseline di
 
 ## Related work
 
-[Graduate research](https://github.com/csmurray-work/parkinsons-thesis) · [Protein networks](https://github.com/csmurray-work/PD-WPPINA) · [Transport model](https://github.com/csmurray-work/compartment-model-demo) · [Glucose feedback](https://github.com/csmurray-work/glucose-insulin-model)
+[Graduate research](https://github.com/csmurray-work/parkinsons-thesis) · [Protein networks](https://github.com/csmurray-work/PD-WPPINA) · [Transport model](https://github.com/csmurray-work/compartment-model-demo) · [Diabetes trial endpoints](https://github.com/csmurray-work/glucose-insulin-model)
 
 ## Coursework and general analytics
 
