@@ -1,8 +1,8 @@
-# Biostatistics and clinical research | Christopher Murray
+# Biostatistics and clinical research
 
 ## Why do the medians and the full survival curves tell different stories?
 
-I used the [Veterans’ Administration lung cancer study](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/veteran.html) to practice working with censored outcomes. This historical randomized trial compares two treatment regimens. My question was how much I would miss if I reported only the median.
+I use the [Veterans’ Administration lung cancer study](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/veteran.html) to practice working with censored outcomes. This historical randomized trial compares two treatment regimens. The question I use this example to answer is how much I would miss if I reported only the median.
 
 ![Kaplan–Meier curves and numbers at risk for the first 360 days](survival.svg)
 
