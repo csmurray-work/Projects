@@ -24,8 +24,9 @@ The previous close had the lowest error in all four rows. Errors are in index po
 I used the [Rdatasets mirror](https://vincentarelbundock.github.io/Rdatasets/) and Python 3.10+. The [benchmark](benchmark.py) checks the file hash and row order before scoring.
 
 ```sh
+cd coursework/stock-time-series
 curl -fL https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/datasets/EuStockMarkets.csv -o indices.csv
-cd coursework/stock-time-series\npython benchmark.py indices.csv
+python benchmark.py indices.csv
 python -m pip install pytest
 pytest -q tests
 ```
