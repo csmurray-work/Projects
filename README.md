@@ -2,6 +2,8 @@
 
 ## Research and clinical programming
 
+- [COVID-19 vaccination coverage · WHO regional comparisons in Python](clinical/covid-19/)
+- [Type 2 diabetes · Glucose, insulin and metformin simulations](clinical/qsp-type-2-diabetes/)
 - [Parkinson’s disease · Four-compartment pharmacokinetic model](https://github.com/csmurray-work/compartment-model-demo)
 - [Clinical trial programming · SAS and Python](https://github.com/csmurray-work/sas-clinical-trials)
 - [Lung cancer survival analysis · Kaplan–Meier and log-rank testing](clinical/survival/)
