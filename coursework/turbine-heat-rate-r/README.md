@@ -1,5 +1,7 @@
 # Gas turbine heat rates and sample size planning
 
+[**Open the visual analysis**](story.ipynb) · How many engines would I need for a margin of 500?
+
 I reconstructed this exercise from my Statistical Methods R history and the HEATRATE column of GASTURBINE_Part.xlsx. My original session used a one-sided t-test and a sample size calculation. I added a check on the degrees of freedom when planning a new sample.
 
 Run `Rscript analysis.R` from this folder. The [script](analysis.R) includes the sample size, mean and sample standard deviation, so the original course workbook is unnecessary.

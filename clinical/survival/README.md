@@ -1,5 +1,7 @@
 # Lung Cancer Survival Analysis — Kaplan–Meier Curves and Log-Rank Testing in Python and SAS
 
+[**Open the visual analysis**](story.ipynb) · Why did the medians differ by 51 days when the curves crossed?
+
 **How can two groups have median survival times of 103 and 52 days, yet a log-rank p-value of 0.9277?** I used the [Veterans’ Administration lung cancer study](https://stat.ethz.ch/R-manual/R-devel/library/survival/html/veteran.html) to see what each summary captures.
 
 [Python analysis](survival_analysis.py) · [Plot code](plot_survival.py) · [SAS program](https://github.com/csmurray-work/sas-clinical-trials/blob/main/studies/lung-cancer-survival/04_survival.sas) · [Comparison tests](test_survival.py)

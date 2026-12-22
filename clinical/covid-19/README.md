@@ -1,5 +1,7 @@
 # COVID-19 vaccination coverage by WHO region
 
+[**Open the visual analysis**](story.ipynb) · 205 of 215 reporting areas had both region and first-dose coverage.
+
 I compared the share of people who received at least one dose across reporting areas. I used each area once, so a small territory has the same weight as a large country.
 
 ## Results from the archived files

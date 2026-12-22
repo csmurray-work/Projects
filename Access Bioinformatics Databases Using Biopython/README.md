@@ -1,5 +1,7 @@
 # Access Bioinformatics Databases with Biopython
 
+[**Open the visual analysis**](story.ipynb) · Which of the 20 returned IDs did I follow up?
+
 ## Project Overview
 
 This project demonstrates how **Python and Biopython** can be used to access, retrieve, parse, and analyze biological data from major bioinformatics databases. The project focuses on sequence analysis, literature and nucleotide retrieval, protein structures, protein motifs, and biological pathways.

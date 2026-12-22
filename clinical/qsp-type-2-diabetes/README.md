@@ -1,5 +1,7 @@
 # Type 2 diabetes · Glucose, insulin and metformin
 
+[**Open the visual analysis**](story.ipynb) · 7,638 saved glucose values fell below the intended model floor.
+
 I used ordinary differential equations to explore how glucose and insulin change after meals and how adding metformin changes the model. I kept the [six simulation exports](outputs/) separate from the clinical trial analysis.
 
 ## What I could reproduce

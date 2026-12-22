@@ -1,5 +1,7 @@
 # Financial reporting coursework
 
+[**Open the visual analysis**](story.ipynb) · 38 values switched from negative to positive in matched line items.
+
 This archived project reshapes an income statement export into a table for a Tableau dashboard. The [original cleaning notebook](Income-Statement-Cleaning-Jupyter%20Notebook.ipynb) transposes the workbook to one row per fiscal year. Its saved output has five rows (2021–2025) and 23 columns.
 
 ## Limits of the archived workbook and dashboard

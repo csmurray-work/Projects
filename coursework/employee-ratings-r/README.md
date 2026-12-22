@@ -1,5 +1,7 @@
 # Education and employee performance ratings
 
+[**Open the visual analysis**](story.ipynb) · The group with the highest share of top ratings had the smallest sample.
+
 For my 2023 Statistical Methods final project, I asked whether average performance ratings differed across five education groups. The first thing I noticed when revisiting the data was how narrow the rating scale was. All 1,470 records had a rating of either 3 or 4.
 
 That makes the mean easy to interpret. A mean of 3.15 means that 15% of the group received a 4. The share ranged from 14.3% to 18.8%, and the group with the highest share was also the smallest, with 48 records.

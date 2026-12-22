@@ -1,5 +1,7 @@
 # Stock market time series
 
+[**Open the visual analysis**](story.ipynb) · The prior close beat three moving averages on all four indices.
+
 My original notebook used CNN’s Fear & Greed Index. I explored sentiment ratings and used lagged index values and rolling statistics in a random forest regression. The historical CNN response and fitted model are absent from this repository.
 
 ## Separate benchmark using European stock indices
